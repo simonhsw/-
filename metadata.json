@@ -1,0 +1,7 @@
+{
+  "name": "幻发 AI - 智能发型设计平台",
+  "description": "基于 Gemini 2.5 Flash Image 的专业 AI 发型设计工具，支持拍照上传、自动匹配与深度定制。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
